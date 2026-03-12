@@ -1,0 +1,6 @@
+# Ignore CSV files
+*.csv
+*.env
+# Python cache
+__pycache__/
+*.pyc
